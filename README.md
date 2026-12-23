@@ -1,16 +1,16 @@
 # EDEKA Sales Performance Dashboard
 
-An interactive Sales Analytics Dashboard developed using **Microsoft Power BI**, **DAX**, and Excel.
+An interactive Sales Analytics Dashboard built using **Microsoft Power BI**, **DAX**, and Microsoft Excel.
 
 ## Project Overview
 
-This project demonstrates how sales data can be analyzed and transformed into meaningful business insights using Power BI.
+This project demonstrates how sales data can be transformed into meaningful business insights using Power BI.
 
-The dashboard provides an overview of sales performance, product categories, customer behavior, and city-wise sales.
+The dashboard analyzes sales performance, product categories, customer behavior, monthly trends, and city-wise sales.
 
 ## Dashboard Preview
 
-![Sales Dashboard](Screenshots/Sales_Dashboard_Professional.png)
+![EDEKA Sales Performance Dashboard](Rahman_EDEKA_Sales_Dashboard.png.png)
 
 ## Key Features
 
@@ -37,9 +37,11 @@ The dashboard provides an overview of sales performance, product categories, cus
 
 ## Project Files
 
-- `EDEKA_Sales_Dashboard.pbix` – Power BI dashboard file
-- `Sales_Data.xlsx` – Practice dataset
-- `Sales_Dashboard_Professional.png` – Dashboard screenshot
+| File Name | Description |
+|---|---|
+| `Rahman_EDEKA_Sales_Dashboard.pbix` | Interactive Power BI dashboard |
+| `Rahman_EDEKA_Practice_Sales_Data_100_Rows.xlsx` | Practice sales dataset with 100 rows |
+| `Rahman_EDEKA_Sales_Dashboard.png.png` | Dashboard screenshot |
 
 ## Learning Objectives
 
@@ -48,6 +50,7 @@ The dashboard provides an overview of sales performance, product categories, cus
 - Designing interactive dashboards
 - Building KPI cards and charts
 - Analyzing sales performance
+- Presenting business insights
 
 ## Dataset Disclaimer
 
