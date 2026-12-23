@@ -10,7 +10,7 @@ The dashboard analyzes sales performance, product categories, customer behavior,
 
 ## Dashboard Preview
 
-![EDEKA Sales Performance Dashboard](Rahman_EDEKA_Sales_Dashboard.png.png)
+![EDEKA Sales Performance Dashboard](Rahman_EDEKA_Sales_Dashboard.png)
 
 ## Key Features
 
@@ -41,7 +41,7 @@ The dashboard analyzes sales performance, product categories, customer behavior,
 |---|---|
 | `Rahman_EDEKA_Sales_Dashboard.pbix` | Interactive Power BI dashboard |
 | `Rahman_EDEKA_Practice_Sales_Data_100_Rows.xlsx` | Practice sales dataset with 100 rows |
-| `Rahman_EDEKA_Sales_Dashboard.png.png` | Dashboard screenshot |
+| `Rahman_EDEKA_Sales_Dashboard.png` | Dashboard screenshot |
 
 ## Learning Objectives
 
